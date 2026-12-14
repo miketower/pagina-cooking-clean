@@ -216,13 +216,103 @@ h3 { margin-bottom: .55rem; font-size: 1.19rem; line-height: 1.22; }
   .demo video { grid-area: 1 / 1; }
 }
 
-.benefits { background: #eef5fa; }
+.benefits { background: #f2f8fc; }
+.benefits h2 { font-size: clamp(2.2rem, 4.5vw, 3.65rem); margin-bottom: 2.25rem; }
+.benefit-layout {
+  display: grid;
+  grid-template-columns: 46% 1fr;
+  gap: 6%;
+}
+.benefit-visual {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.4rem;
+  min-height: 29rem;
+  background: var(--navy);
+}
+.benefit-visual figure { position: absolute; inset: 0; }
+.benefit-visual figure[aria-hidden="true"] { opacity: 0; }
+.benefit-visual img { width: 100%; height: 100%; object-fit: cover; }
+.benefit-visual figcaption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  background: linear-gradient(0deg, #032039fa, #042742aa 30%, transparent 68%);
+  color: white;
+  padding: 7%;
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  font-weight: 620;
+  letter-spacing: -.025em;
+}
+.benefit-visual strong {
+  color: #ffa55f;
+  font-size: clamp(2.25rem, 5vw, 4.3rem);
+  line-height: 1.16;
+  letter-spacing: -.055em;
+}
+.benefit-list { align-self: center; border-top: 1px solid #c6dbe8; }
+.benefit-list details { border-bottom: 1px solid #c6dbe8; }
+.benefit-list summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  font-size: clamp(1.125rem, 1.65vw, 1.375rem);
+  font-weight: 730;
+  letter-spacing: -.025em;
+  color: var(--navy);
+  cursor: pointer;
+}
+.benefit-list summary::-webkit-details-marker { display: none; }
+.benefit-list summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.benefit-list summary:hover, .benefit-list details[open] summary { color: var(--blue); }
+.benefit-list svg {
+  flex: none;
+  width: 1.875rem;
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.benefit-list summary::after {
+  content: "";
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin-left: auto;
+  background: linear-gradient(var(--blue) 0 0) center / 100% 2px no-repeat,
+              linear-gradient(var(--blue) 0 0) center / 2px 100% no-repeat;
+}
+.benefit-list details[open] summary::after {
+  background: linear-gradient(#d26011 0 0) center / 100% 2px no-repeat;
+}
+.benefit-list p { margin: 0 2rem 1.5rem 2.875rem; color: #38566b; font-size: 1.0625rem; line-height: 1.6; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .benefit-visual figure { transition: opacity .4s; }
+  .benefit-list details::details-content {
+    interpolate-size: allow-keywords;
+    overflow: hidden;
+    block-size: 0;
+    transition: block-size .28s ease, content-visibility .28s allow-discrete;
+  }
+  .benefit-list details[open]::details-content { block-size: auto; }
+}
+
+@media (max-width: 900px) {
+  .benefits h2 { margin-bottom: 1.5rem; }
+  .benefit-layout { display: block; }
+  .benefit-visual { min-height: clamp(13.25rem, 54vw, 21rem); margin-bottom: 1.5rem; }
+  .benefit-list summary { gap: .75rem; padding-block: 1.125rem; }
+  .benefit-list svg { width: 1.5rem; }
+  .benefit-list p { margin: 0 0 1.125rem 2.25rem; font-size: 1rem; }
+}
+
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
-.benefit-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.benefit-grid h3 { color: var(--blue); }
-.benefit-grid article { padding: 1.5rem; border-top: 3px solid var(--blue); border-radius: .5rem; background: #fff; }
-.benefit-grid p, .case p:not(.eyebrow) { color: var(--mute); }
-.benefit-grid p { margin-bottom: 0; }
+.case p:not(.eyebrow) { color: var(--mute); }
 .intro { max-width: 44rem; }
 .case { border: 1px solid var(--line); border-radius: .65rem; overflow: hidden; }
 .comparison { position: relative; display: grid; grid-template-columns: 1fr 1fr; background: #e9eff3; }
@@ -243,7 +333,6 @@ h3 { margin-bottom: .55rem; font-size: 1.19rem; line-height: 1.22; }
 .site-footer .brand { flex-basis: 12rem; }
 
 @media (max-width: 1080px) {
-  .benefit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .industries ul { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 760px) {

@@ -8,6 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="scroll.js" defer></script>
+  <script src="benefits.js" defer></script>
   <script src="comparison.js" defer></script>
   <script src="chat.js" defer></script>
 </head>
@@ -157,17 +158,68 @@
 
     <section id="beneficios" class="benefits">
       <div class="wrap section">
-        <p class="eyebrow">Beneficios</p>
-        <h2 data-scroll-distance="18">Ahorro y seguridad en la cocina</h2>
-        <div class="cards benefit-grid">
-          <article><h3>Menos riesgos laborales</h3><p>Al reducir el tallado manual de filtros y charolas, el personal tiene menos contacto con bordes que pueden causar cortes.</p></article>
-          <article><h3>Apoyo en auditorías y certificaciones</h3><p>La limpieza periódica ayuda a cumplir las normas de salubridad y a preparar la cocina para auditorías de higiene y procesos de certificación.</p></article>
-          <article><h3>Menos agua e insumos</h3><p>La limpieza por inmersión ayuda a reducir el consumo de agua, fibras y otros productos de limpieza.</p></article>
-          <article><h3>Mayor vida útil</h3><p>El proceso evita el rayado por tallado y la fórmula es compatible con utensilios de aluminio.</p></article>
-          <article><h3>Costo fijo mensual</h3><p>El servicio en comodato incluye producto, reparaciones, repuestos y mantenimiento. Ofrecemos capacitación continua.</p></article>
-          <article><h3>Higiene en la cocina</h3><p>Retirar los residuos de grasa ayuda a mantener las condiciones de higiene y reduce las fuentes de alimento para insectos.</p></article>
-          <article><h3>Menos tallado manual</h3><p>La inmersión facilita el desincruste y reduce la necesidad de tallar las piezas y usar desincrustantes agresivos.</p></article>
-          <article><h3>Más tiempo para otras tareas</h3><p>Los ciclos de mantenimiento más cortos ayudan a organizar la limpieza de más utensilios durante la operación.</p></article>
+        <p class="eyebrow">Beneficios de BIO-3000</p>
+        <h2>Ahorro y seguridad en la cocina</h2>
+        <div class="benefit-layout">
+          <div class="benefit-visual">
+            <figure id="beneficio-agua" aria-hidden="false">
+              <img src="assets/agua.webp" alt="" width="800" height="533" loading="lazy">
+              <figcaption><strong>30 días</strong> sin cambiar el agua</figcaption>
+            </figure>
+            <figure id="beneficio-lavado" aria-hidden="true">
+              <img src="assets/lavado.webp" alt="" width="800" height="533" loading="lazy">
+              <figcaption><strong>Menos tallado</strong> más tiempo para otras tareas</figcaption>
+            </figure>
+            <figure id="beneficio-charolas" aria-hidden="true">
+              <img src="assets/charolas.webp" alt="" width="800" height="533" loading="lazy">
+              <figcaption><strong>Higiene</strong> en cada jornada</figcaption>
+            </figure>
+            <figure id="beneficio-sartenes" aria-hidden="true">
+              <img src="assets/sartenes.webp" alt="" width="800" height="533" loading="lazy">
+              <figcaption><strong>Menos rayones</strong> en ollas, moldes y sartenes</figcaption>
+            </figure>
+            <figure id="beneficio-servicio-mensual" aria-hidden="true">
+              <img src="assets/servicio-mensual.webp" alt="" width="800" height="533" loading="lazy">
+              <figcaption><strong>Costo fijo</strong> cada mes</figcaption>
+            </figure>
+          </div>
+          <div class="benefit-list">
+            <details name="beneficios" data-figure="beneficio-agua" open>
+              <summary>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C9 7 4.5 11 4.5 14.5a7.5 7.5 0 0 0 15 0C19.5 11 15 7 12 2ZM8 14q0 3 3 4"/></svg>
+                Menos agua e insumos
+              </summary>
+              <p>La solución de BIO-3000 dura 30 días sin cambiar el agua. La inmersión ayuda a ahorrar agua y reduce el uso de fibras y desincrustantes agresivos.</p>
+            </details>
+            <details name="beneficios" data-figure="beneficio-lavado">
+              <summary>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6ZM8 12l3 3 5-6"/></svg>
+                Menos riesgos para el personal
+              </summary>
+              <p>Al tallar menos los filtros y las charolas, el personal reduce el contacto con bordes que pueden causar cortes y gana tiempo para otras tareas.</p>
+            </details>
+            <details name="beneficios" data-figure="beneficio-charolas">
+              <summary>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5H5v17h14V5h-3M9 3h6v4H9ZM8 14l3 3 5-6"/></svg>
+                Apoyo en auditorías y certificaciones
+              </summary>
+              <p>Retirar la grasa acumulada reduce las fuentes de alimento para insectos. La limpieza periódica ayuda a cumplir las normas de salubridad y a preparar la cocina para auditorías de higiene.</p>
+            </details>
+            <details name="beneficios" data-figure="beneficio-sartenes">
+              <summary>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v9q0 3-3 3H7q-3 0-3-3ZM2 8h20M9 5h6M2 12h2m16 0h2"/></svg>
+                Mayor vida útil de los utensilios
+              </summary>
+              <p>Al reducir el tallado abrasivo, se protege la superficie de las piezas. La fórmula también es compatible con utensilios de aluminio.</p>
+            </details>
+            <details name="beneficios" data-figure="beneficio-servicio-mensual">
+              <summary>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v15H3ZM3 10h18M8 3v5m8-5v5M9 15l2 2 4-4"/></svg>
+                Costo fijo con mantenimiento incluido
+              </summary>
+              <p>La cuota mensual incluye el equipo en comodato, detergente, reparaciones, repuestos y mantenimiento. Tu personal recibe capacitación continua.</p>
+            </details>
+          </div>
         </div>
       </div>
     </section>
