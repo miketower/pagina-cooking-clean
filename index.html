@@ -10,6 +10,7 @@
   <script src="scroll.js" defer></script>
   <script src="benefits.js" defer></script>
   <script src="comparison.js" defer></script>
+  <script src="contact.js" defer></script>
   <script src="chat.js" defer></script>
 </head>
 <body id="inicio">
@@ -23,7 +24,7 @@
         <a href="#resultados">Resultados</a>
         <a href="#clientes">Clientes</a>
       </nav>
-      <a class="button button-small" href="https://wa.me/528110601127">Prueba sin costo <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <a class="button button-small" href="#prueba">Prueba sin costo <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
     </div>
   </header>
 
@@ -34,7 +35,7 @@
         <h1 id="hero-title">Limpieza profunda para cocinas y panaderías<span>.</span></h1>
         <p class="hero-description">Elimina grasa y cochambre por inmersión. La solución de BIO-3000 dura <strong>30 días sin cambiar el agua.</strong></p>
         <div class="actions">
-          <a class="button" href="https://wa.me/528110601127">Solicita una prueba <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          <a class="button" href="#prueba">Solicita una prueba <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
           <a class="text-link" href="#video">Ver video (16 s)</a>
         </div>
       </div>
@@ -137,6 +138,7 @@
         <h2>Así funciona BIO-3000</h2>
         <p>En el tanque de acero inoxidable, una solución de detergente alcalino a unos 80 °C desprende la grasa y el cochambre de ollas, charolas y filtros de campana. La fórmula es compatible con utensilios de aluminio.</p>
         <p>El equipo puede operar las 24 horas. El detergente conserva su eficacia durante <strong>30 días sin necesidad de cambiar el agua.</strong></p>
+        <a class="guide-link" href="sistema-bio-3000.html">Conoce el sistema a detalle <span aria-hidden="true">→</span></a>
       </div>
       <figure class="machine" data-scroll-distance="-36">
         <img src="assets/tanque-cerrado.webp" width="800" height="621" alt="Tanque de acero inoxidable de Cooking Clean con la tapa cerrada" loading="lazy">
@@ -303,12 +305,45 @@
       </div>
     </section>
 
-    <section id="prueba" class="trial">
-      <div class="wrap section">
-        <p class="eyebrow">Tu mejor aliado</p>
-        <h2 data-scroll-distance="16">Solicita una prueba sin costo</h2>
-        <p>Conoce lo que BIO-3000 puede hacer por los utensilios de tu cocina.</p>
-        <a class="button" href="https://wa.me/528110601127">Solicita tu prueba por WhatsApp <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+    <section id="prueba" class="trial" aria-labelledby="trial-title">
+      <div class="wrap section trial-layout">
+        <div class="trial-copy">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="trial-title">Solicita una prueba sin costo</h2>
+          <p>Cuéntanos qué piezas necesitas limpiar. También puedes pedir una cotización o resolver dudas sobre BIO-3000.</p>
+          <a href="tel:+528115881508">Llámanos al 811 588 15 08</a>
+        </div>
+        <form id="consulta" class="contact-form" aria-labelledby="contact-title" hidden>
+          <h3 id="contact-title">Habla con nuestro equipo</h3>
+          <div class="contact-fields">
+            <label>Nombre
+              <input name="nombre" autocomplete="name" required pattern=".*\S.*" maxlength="70" placeholder="Tu nombre">
+            </label>
+            <label>Empresa <span>(opcional)</span>
+              <input name="empresa" autocomplete="organization" maxlength="80" placeholder="Tu negocio">
+            </label>
+          </div>
+          <label>¿Qué te interesa?
+            <select name="motivo">
+              <option>Prueba sin costo</option>
+              <option>Cotización</option>
+              <option>Información sobre BIO-3000</option>
+            </select>
+          </label>
+          <label>Mensaje <span>(opcional)</span>
+            <textarea name="mensaje" rows="3" maxlength="400" placeholder="Por ejemplo, necesito limpiar moldes de aluminio en mi panadería."></textarea>
+          </label>
+          <p id="contact-help">Elige dónde abrir tu mensaje. Revísalo y envíalo desde esa aplicación. Te responderemos por el mismo medio.</p>
+          <div class="contact-actions">
+            <button class="button" type="submit" value="whatsapp" aria-describedby="contact-help">Abrir WhatsApp</button>
+            <button class="button" type="submit" value="correo" aria-describedby="contact-help">Usar correo</button>
+          </div>
+          <p class="contact-status" role="status"></p>
+          <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">Consulta el aviso de privacidad</a>
+        </form>
+        <noscript>
+          <p><a href="mailto:ventas@cookingclean.mx">Escríbenos por correo</a> o <a href="https://wa.me/528110601127">solicita tu prueba por WhatsApp</a>.</p>
+        </noscript>
       </div>
     </section>
   </main>
@@ -326,10 +361,11 @@
         </div>
         <nav aria-labelledby="footer-nav">
           <h2 id="footer-nav">Explora</h2>
-          <a href="#sistema">Sistema BIO-3000</a>
+          <a href="sistema-bio-3000.html">Sistema BIO-3000</a>
           <a href="#beneficios">Beneficios</a>
           <a href="#resultados">Antes y después</a>
           <a href="#clientes">Nuestros clientes</a>
+          <a href="#prueba">Formulario de contacto</a>
         </nav>
         <div class="footer-contact">
           <h2>Contáctanos</h2>
