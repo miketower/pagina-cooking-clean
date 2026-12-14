@@ -72,5 +72,12 @@
   widget.querySelectorAll('.chat-suggestions button').forEach(button => {
     button.addEventListener('click', () => ask(button.textContent));
   });
+  // Keep the contact links clear of the floating invitation.
+  if ('IntersectionObserver' in window) {
+    const footerObserver = new IntersectionObserver(entries => {
+      widget.classList.toggle('over-footer', entries[entries.length - 1].isIntersecting);
+    });
+    footerObserver.observe(document.querySelector('.site-footer'));
+  }
   toggle.hidden = false;
 })();
